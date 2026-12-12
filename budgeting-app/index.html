@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make it truly yours</title>
+
+    <link rel="icon" type="image/png" href="../images/icon.png">
+
+    <link rel="stylesheet" href="../base.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div class="logo">
+            MITY
+        </div>
+        <nav class="links">
+            <a href="../" class="link">Home</a>
+            <a href="../about/" class="link">About</a>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="title-container">
+            <h1 class="title"> Budgeting App </h1>
+        </div>
+
+        <h2 class="section">About The Software</h2>
+
+        <p class="explaination">
+            The Budgeting App was created to give people the ability to track their expenses, budgets, and income, in a way which is 
+            both simple and free to use. It provides useful utilities for tracking recurring expenses, amortizing out big expenses, and comparing 
+            spening against a budget, with even more features to come. With all data stored locally and no connections outside to the 
+            internet, your data is yours, safe from prying eyes.
+        </p>
+
+        <h2 class="section">See It In Action</h2>
+         <div class="video-container">
+            <iframe width="560" height="315" 
+                src="https://www.youtube.com/embed/JfBsukH7yuU?si=TCg8Lu8KcevzOPwh" 
+                title="YouTube video player" frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+         </div>
+
+        <p class="explaination">Source code available <a href="https://github.com/Daniel-Jarvis/Budget-App">here</a>.</p>
+
+        <details>
+            <summary class="section"> More About The Software</summary>
+            <p class="explaination">
+                This piece of software was created to address a problem experienced when first starting to track spending and maintain a 
+                budget, that being the existing software was either not free to use or was full of ads. With this as motivation, work on 
+                the Budgeting App, though the name is still in development, was begun. At the core of this software was 3 guiding principles.
+                <ul>
+                    <li class="bullet">
+                        The application should not be overcomplicated. In this case, that means that it is a native application written in C++ using Qt. 
+                        Many applications are built as a browser application, even if they don't require the vast majority of the features which 
+                        being a browser application gives. This results in an application which takes far more memory and is far slower that it 
+                        otherwise needs to be.
+                    </li>
+                    <li class="bullet">
+                        All the data which the application generates and uses should belong exclusively to the user. With nearly every application harvesting as much 
+                        data as possible to sell on to data brokers or anyone else who might be interested. For this reason, all data generated and used 
+                        is stored locally in a SQLite database, where the user has full control over it and no one else has access to it.
+                    </li>
+                    <li class="bullet">
+                        The application should be free to use and accessible. It feels like every piece of software comes with a subscription service,
+                        long gone are the days of buying a peice of software once and actually owning it. While there is nothing wrong with software 
+                        as a subscription so long as it makes sense, for a simple application that tracks expenses there is no need, that's why the entire
+                        codebase for this application is available for free on github.
+                    </li>
+                </ul>
+            </p>
+        </details>
+    </main>
+
+    <footer class="bottom-bar">
+        <nav class="links">
+            <a href="https://github.com/Daniel-Jarvis?tab=repositories" class="link">GitHub</a>
+        </nav>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make it truly yours</title>
+
+    <link rel="icon" type="image/png" href="../images/icon.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="../base.css">
+    <link rel="stylesheet" href="../project.css">
+</head>
+
+<header class="top-bar">
+    <div class="logo">
+        MITY
+    </div>
+    <nav class="links">
+            <a href="../" class="link">Home</a>
+            <a href="../about/" class="link">About</a>
+    </nav>
+</header>
+
+<body>
+    <main>
+        <div class="title-container">
+            <h1 class="title"> RCL Creator </h1>
+        </div>
+
+        <h2 class="section">About The Software</h2>
+
+        <p class="explaination">
+            With countless job boards to check for postings and the odds of any given application leading to an interview being so low, 
+            the job hunt has never been harder. RCL Creator helps make the hunt just that little bit easier. Once you write out your previous jobs,
+            education, and experiences, whenever you give it a job posting it will pull the best of what you have to offer and generate a resume and 
+            cover letter tailor made to that job posting which you can edit and refine how like. The job hunt is already stressful and tedious enough, 
+            there's no need to make it more so with countless hours of writing, use RCL Creator and have a bespoke resume and cover letter every time.
+        </p>
+
+        <details>
+            <summary class="section"> More About The Software</summary>
+            <p class="explaination">
+                This piece of software was created to address the problem of needing to stand out from the crowd of potentially hundrends of applicants
+                when applying for jobs. The best way to do that is with a resume and cover letter tailored to each individual job posting, but with so 
+                many job postings to apply to, and good odds that some of those posting are for ghost jobs rather than an actual posting, it's not 
+                feasible to create a custom application package for every posting. This leads to the creation of RCL Creator, which given a set of skills,
+                experiences, and accomplishments, along with a job posting, will create a custom resume and cover letter that can be further refined in an 
+                in-application text editor. There are a couple of key ideas behind this application.
+                <ul>
+                    <li class="bullet">
+                        The application should not be overcomplicated. In this case, that means that it is a native application written in C++ using Qt. 
+                        Many applications are built as a browser application, even if they don't require the vast majority of the features which 
+                        being a browser application gives. This results in an application which takes far more memory and is far slower that it 
+                        otherwise needs to be.
+                    </li>
+                    <li class="bullet">
+                        All the data which the application generates and uses should belong exclusively to the user. Employment and education details
+                        are sensitive pieces of information, and nearly every application in existance harvests as much 
+                        data as possible to sell on to data brokers or anyone else who might be interested. For this reason, all data generated and used 
+                        is stored locally in xml files, where the user has full control over it and no one else has access to it.
+                    </li>
+                    <li class="bullet">
+                        The application should be free to use and accessible. It feels like every piece of software comes with a subscription service,
+                        long gone are the days of buying a peice of software once and actually owning it. While there is nothing wrong with software 
+                        as a subscription so long as it makes sense, for a simple application that tracks expenses there is no need, that's why the entire
+                        codebase for this application is available for free on github.
+                    </li>
+                </ul>
+            </p>
+            <p class="explaination">
+                The RCL Creator is in a usable state and can be used to generate customized resumes and cover letters, however, its functionalities are quite 
+                basic. While there is no intention to continue development on the application for the time being to make it more feature rich, there are 
+                many possible avenues for enhancement. If development ever resumes on the applicaiton, it will be directed at creating a light weight 
+                LLM specialized in generating resumes and cover letters which can be bundled with the application to generate even better quality outputs.
+            </p>
+        </details>
+    </main>
+
+    <!-- The reason the script is at the bottom is to ensure the DOM is built before it tries to interact with it -->
+    <!-- <script>
+    </script> -->
+</body>
+
+<footer class="bottom-bar">
+    <nav class="links">
+        <a href="https://github.com/Daniel-Jarvis?tab=repositories" class="link">GitHub</a>
+    </nav>
+</footer>
+</html>

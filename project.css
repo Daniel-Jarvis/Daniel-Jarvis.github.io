@@ -1,0 +1,40 @@
+.title-container{
+      min-height: 10vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px 24px;
+}
+
+.title{
+      font-family: "DM Serif Display", Georgia, serif;
+      color: var(--charcoal);
+      font-size: clamp(2rem, 5vw, 4.5rem);
+      font-weight: 400;
+      letter-spacing: -0.035em;
+}
+
+.explaination{
+    color: var(--charcoal);
+    margin-left: 15vw;
+    margin-right: 15vw;
+    font-size: clamp(0.5rem, 1.3vw, 2rem);
+}
+
+.video-container{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    padding: clamp(0.5rem, 3vh, 3rem) 0 clamp(0.5rem, 3vh, 3rem);
+}
+
+.bullet{
+    margin-left: 17vw;
+    margin-bottom: 2vh;
+    margin-right: 17vw;
+    color: var(--charcoal);
+    font-size: clamp(0.5rem, 1.3vw, 2rem);
+}
